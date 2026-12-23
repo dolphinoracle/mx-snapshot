@@ -264,7 +264,7 @@ void printError(const QString &message)
     const QString version = sanitizeTemplateValue(args.at(1));
     const QString codename = sanitizeTemplateValue(args.at(2));
     const QString content = QString("PRETTY_NAME=\"%1 %2 %3\"\n"
-                                    "DISTRIB_ID=\"%1\"\n"
+                                    "DISTRIB_ID=%1\n"
                                     "DISTRIB_RELEASE=\"%2\"\n"
                                     "DISTRIB_CODENAME=\"%3\"\n"
                                     "DISTRIB_DESCRIPTION=\"%1 %2 %3\"\n")
